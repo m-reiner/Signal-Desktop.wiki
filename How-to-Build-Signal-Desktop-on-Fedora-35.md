@@ -27,7 +27,17 @@ Since Signal only officially supports Debian-based Linux distributions, their co
 2. Search for `"deb"` (for the current v5.36.0-beta.2 release of Signal, you'll find "deb" on line 388 immediately below the line with `"target": [`)
 3. Update that "deb" to be `"Appimage"`
 
-Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 5.36.0-beta 2, the only instance of "deb" I had to update was on line 388.
+Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 5.36.0-beta 2, the only instance of "deb" I had to update was on line 388.  When you're done, it should look something like this snippet:
+
+```
+      "target": [
+        "Appimage"
+      ],
+      "icon": "build/icons/png"
+    },
+    "deb": {
+      "depends": [
+```
 
 ## Build the package
 
