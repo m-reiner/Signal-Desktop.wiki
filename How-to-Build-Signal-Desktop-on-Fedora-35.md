@@ -1,4 +1,4 @@
-First, ensure you have all prerequisite tools installed:
+## Install all prerequisite tools
 
 1. `sudo dnf groupinstall 'Development Tools'`
 2. `sudo dnf install gcc`
@@ -8,6 +8,8 @@ First, ensure you have all prerequisite tools installed:
 6. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash`
 7. `sudo dnf install git-lfs`
 8. `sudo npm install --global yarn`
+
+## Clone the Signal-Desktop repository
 
 Next, you'll need to clone the active Signal-Desktop repository from signalapp on Github to a local file on your computer:
 
