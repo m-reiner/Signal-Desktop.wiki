@@ -9,9 +9,23 @@ First, ensure you have all prerequisite tools installed:
 7. `sudo dnf install git-lfs`
 8. `sudo npm install --global yarn`
 
-Need to test if using dnf to install npm gives you the latest version.  If not, use these steps (up to date as of March 15, 2022):
+Next, you'll need to clone the active Signal-Desktop repository from signalapp on Github to a local file on your computer:
 
-`
+* `git clone https://github.com/signalapp/Signal-Desktop.git ~/.gitware/Signal-Desktop`
+
+From there, navigate to the folder where you saved your local copy of the Signal-Desktop repository.  In my example above, we saved it to ~/.gitware/Signal-Desktop:
+
+* `cd ~/.gitware/Signal-Desktop`
+
+Since Signal only officially supports Debian-based Linux distributions, their code is set up to create a .deb package by default.  We'll need to change that behavior so it creates an Appimage instead so we can run it on Fedora.  To accomplish this:
+
+1. Open the "package.json" file in the root directory of your local copy of Signal-Desktop (~/.gitware/Signal-Desktop in my example)
+2. Search for 'deb' (for the current "v5.36.0-beta.2" release, you'll find it on line 388 immediately below the line with "target": [)
+3. Update that "deb" to be "Appimage" (you can ignore the 'deb' entry that is immediately followed by "depends" below, you only need to update the first instance of 'deb')
+
+
+
+
 git clone https://github.com/signalapp/Signal-Desktop.git ~/.gitware/Signal-Desktop
 git checkout tags/v5.36.0-beta.2
 
