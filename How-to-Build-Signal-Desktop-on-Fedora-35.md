@@ -31,13 +31,40 @@ Ignore the second "deb" entry that is immediately followed by "depends" below th
 
 ## Build the package
 
-git checkout tags/v5.36.0-beta.2
+Now we have come to the part where we actually create the executable we'll be running on Fedora, the actual application.  While you're still in your local instance of Signal-Desktop, which would be `~/.gitware/Signal-Desktop` if you've been following my guide exactly, issue the following commands.  ****Allow each command to finish before proceeding to the next.****
 
-Need to check if actually needed: 
-sudo dnf install python
+Note: some of the commands, especially the Yarn ones, can take quite some time depending on the speed of your computer and the speed of your internet connection.
 
+1. `git checkout tags/v5.36.0-beta.2` - this was the most recent build at the time this guide was written; feel free to use whatever is the current build when you're running through this guide.
+2. `yarn install`
+3. `yarn generate`
+4. `yarn build-release`
 
+## Set up your new app
 
+Provided all the steps in the previous section to build the package completed successfully, congratulations: you have a launch-able application now!  From your local copy of Signal-Desktop, you can find it by navigating to /release/linux-unpacked.  If you've been following my guide exactly, yours would be in `~/.gitware/Signal-Desktop/release/linux-unpacked/signal-desktop`.
+
+Now, let's go ahead and make that a little more useful.  As things stand, you'd have to navigate to that file above each time you wanted to launch Signal from your Fedora desktop, and it lacks the pretty icon on top of that.  By setting up a few links, you can set your system up so you can find your new Signal app with the rest of your apps, complete with icon.  This will also allow you to add it to your favorites.
+
+1. `sudo ln -s ~/.gitware/Signal-Desktop/release/linux-unpacked/signal-desktop /usr/local/bin/signal-desktop`
+2. `sudo mkdir /usr/local/share/icons/`
+3. `sudo cp ~/.gitware/Signal-Desktop/images/icon_250.png /usr/local/share/icons/signal.png`
+4. `sudo vi /usr/local/share/applications/signal.desktop`
+
+Now, for the final step, you'll need to paste the code below into the VI editor window that opened, then save (`:w`) and close (`:q`) the file:
+
+```
+[Desktop Entry]
+Name=Signal
+Comment=Private messaging from your desktop
+Exec="signal-desktop" %U
+Terminal=false
+Type=Application
+Icon=signal.png
+StartupWMClass=Signal
+```
+
+And that's it!  You should now be able to find Signal if you look where the rest of your apps are.  Happy chatting.
 
 ***
 Sources:
@@ -45,3 +72,9 @@ Sources:
 https://zngguvnf.org/2018-02-25--building-signal-from-source.html
 
 https://github.com/michelamarie/fedora-signal/wiki/How-to-compile-Signal-Desktop-for-Fedora
+
+***
+Notes to Self
+
+Need to check if actually needed: 
+sudo dnf install python
