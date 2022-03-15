@@ -61,7 +61,7 @@ Now, let's go ahead and make that a little more useful.  As things stand, you'd 
 3. `sudo cp ~/.gitware/Signal-Desktop/images/icon_250.png /usr/local/share/icons/signal.png`
 4. `sudo vi /usr/local/share/applications/signal.desktop`
 
-Now, for the final step, you'll need to paste the code below into the VI editor window that opened, then save (`:w`) and close (`:q`) the file:
+Now, for the final step, you'll need to paste the code below into the VI editor window that opened, then save and close (`:wq`) the file:
 
 ```
 [Desktop Entry]
