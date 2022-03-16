@@ -6,7 +6,7 @@
 4. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash`
 5. `sudo dnf install git-lfs`
 6. `sudo npm install --global yarn`
-7. 'nvm install`
+7. `nvm install`
 8. Close out all instances of your terminal and then re-open it after installing all of the above.
 
 ## Clone the Signal-Desktop repository
