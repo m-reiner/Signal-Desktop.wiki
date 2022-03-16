@@ -1,13 +1,13 @@
 ## Install all prerequisite tools
 
 1. `sudo dnf groupinstall 'Development Tools'`
-2. `sudo dnf install gcc`
-3. `sudo dnf install g++`
-4. `sudo dnf install make`
-5. `sudo dnf install npm`
-6. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash`
-7. `sudo dnf install git-lfs`
-8. `sudo npm install --global yarn`
+2. `sudo dnf install g++`
+3. `sudo dnf install npm`
+4. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash`
+5. `sudo dnf install git-lfs`
+6. `sudo npm install --global yarn`
+7. 'nvm install`
+8. Close out all instances of your terminal and then re-open it after installing all of the above.
 
 ## Clone the Signal-Desktop repository
 
@@ -15,9 +15,10 @@ Next, you'll need to clone the active Signal-Desktop repository from signalapp o
 
 * `git clone https://github.com/signalapp/Signal-Desktop.git ~/.gitware/Signal-Desktop`
 
-From there, navigate to the folder where you saved your local copy of the Signal-Desktop repository.  In my example above, we saved it to ~/.gitware/Signal-Desktop:
+From there, navigate to the folder where you saved your local copy of the Signal-Desktop repository and select the version you'd like to build.  In my example above, we saved the local copy/clone of the Signal project to ~/.gitware/Signal-Desktop:
 
 * `cd ~/.gitware/Signal-Desktop`
+* `git checkout tags/v5.36.0-beta.2` - this was the most recent build at the time this guide was written; feel free to use whatever is the current build when you're running through this guide.
 
 ## Modify package.json
 
@@ -45,7 +46,7 @@ Now we have come to the part where we actually create the executable we'll be ru
 
 Note: some of the commands, especially the Yarn ones, can take quite some time depending on the speed of your computer and the speed of your internet connection.
 
-1. `git checkout tags/v5.36.0-beta.2` - this was the most recent build at the time this guide was written; feel free to use whatever is the current build when you're running through this guide.
+1. `yarn install --frozen-lockfile`
 2. `yarn install`
 3. `yarn generate`
 4. `yarn build-release`
