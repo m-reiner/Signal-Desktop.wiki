@@ -85,7 +85,3 @@ https://zngguvnf.org/2018-02-25--building-signal-from-source.html
 https://github.com/michelamarie/fedora-signal/wiki/How-to-compile-Signal-Desktop-for-Fedora
 
 ***
-Notes to Self
-
-Need to check if actually needed: 
-sudo dnf install python
