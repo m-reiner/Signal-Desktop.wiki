@@ -6,8 +6,7 @@
 4. `sudo dnf install git-lfs`
 5. `sudo npm install --global yarn`
 6. `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.35.3/install.sh | bash`
-7. `nvm install`
-8. Once everything above installs successfully, close out all instances of your terminal and then re-open it
+7. Once everything above installs successfully, close out all instances of your terminal and then re-open it
 
 ## Clone the Signal-Desktop repository
 
@@ -46,10 +45,11 @@ Now we have come to the part where we actually create the executable we'll be ru
 
 Note: some of the commands, especially the Yarn ones, can take quite some time depending on the speed of your computer and the speed of your internet connection.
 
-1. `yarn install --frozen-lockfile`
+1. `nvm install`
 2. `yarn install`
-3. `yarn generate`
-4. `yarn build-release`
+3. `yarn install --frozen-lockfile`
+4. `yarn generate`
+5. `yarn build-release`
 
 ## Set up your new app
 
