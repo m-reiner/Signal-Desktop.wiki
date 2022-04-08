@@ -4,4 +4,4 @@ I have collected the steps in this guide that I have followed to get the Signal 
 
 If you've never built Signal Desktop on your current installation of Fedora, then check out [How To: First Time Build of Signal Desktop for Fedora 35](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-First-Time-Build-of-Signal-Desktop-for-Fedora-35).
 
-If you've already installed Signal Desktop on your current Fedora installation and are looking to update Signal to a newer release, check out [How To: Upgrade Signal In Place on Fedora 35](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-Upgrade-Signal-In-Place-on-Fedora-35)
+If you've already installed Signal Desktop on your current Fedora installation and are looking to update Signal to a newer release, check out [How To: Upgrade Signal Desktop In Place on Fedora 35](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-Upgrade-Signal-Desktop-In-Place-on-Fedora-35)
