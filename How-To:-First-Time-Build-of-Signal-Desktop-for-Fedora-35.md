@@ -1,3 +1,7 @@
+## Intro
+
+If you've never built Signal Desktop on your current install of Fedora, begin here!  If you're looking for how to upgrade the version of Signal Desktop you're running after previously building Signal Desktop on Fedora, check out my [How To: Upgrade Signal In Place on Fedora 35](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-Upgrade-Signal-In-Place-on-Fedora-35).
+
 ## Install all prerequisite tools
 
 1. `sudo dnf groupinstall 'Development Tools'`
