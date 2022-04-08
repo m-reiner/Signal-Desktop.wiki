@@ -1,0 +1,1 @@
+The process to upgrade Signal Desktop to a new version will be very similar to the steps required to build it initially.  I assume in this guide that you have installed the prerequisites listed in my other guide that are required to initially build Signal Desktop in Linux.
