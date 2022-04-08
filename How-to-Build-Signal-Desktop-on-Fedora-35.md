@@ -46,10 +46,9 @@ Now we have come to the part where we actually create the executable we'll be ru
 Note: some of the commands, especially the Yarn ones, can take quite some time depending on the speed of your computer and the speed of your internet connection.
 
 1. `nvm install`
-2. `yarn install`
-3. `yarn install --frozen-lockfile`
-4. `yarn generate`
-5. `yarn build-release`
+2. `yarn install --frozen-lockfile`
+3. `yarn generate`
+4. `yarn build-release`
 
 ## Set up your new app
 
