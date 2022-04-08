@@ -1,4 +1,8 @@
+## Intro
+
 The process to upgrade Signal Desktop to a new version will be very similar to the steps required to build it initially.  I assume in this guide that you have installed the prerequisites listed in my other guide that are required to initially build Signal Desktop in Linux.  I also assume you stuck your code in the same '~/.gitware/Signal-Desktop' folder that I used for my initial build guide.
+
+If you have never before built Signal Desktop on your current Fedora installation, please refer to my [How To: First Time Build of Signal Desktop for Fedora 35](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-First-Time-Build-of-Signal-Desktop-for-Fedora-35)
 
 ## Clone the Signal-Desktop repository
 
