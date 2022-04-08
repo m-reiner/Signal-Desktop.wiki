@@ -9,8 +9,7 @@ If you've never built Signal Desktop on your current install of Fedora, begin he
 3. `sudo dnf install npm`
 4. `sudo dnf install git-lfs`
 5. `sudo npm install --global yarn`
-6. [Install nvm.sh](https://github.com/nvm-sh/nvm#installing-and-updating)
-  a.As of April 8, 2022, the latest version is 0.39.1 and can be installed using this command: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash`
+6. [Install nvm.sh](https://github.com/nvm-sh/nvm#installing-and-updating) I used this command as of April 8, 2022: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.39.1/install.sh | bash`
 7. Once everything above installs successfully, close out all instances of your terminal and then re-open it
 
 ## Clone the Signal-Desktop repository
