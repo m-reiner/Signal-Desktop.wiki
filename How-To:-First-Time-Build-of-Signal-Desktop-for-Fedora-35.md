@@ -79,12 +79,3 @@ StartupWMClass=Signal
 ```
 
 And that's it!  You should now be able to find Signal if you look where the rest of your apps are.  Happy chatting.
-
-***
-Sources:
-
-https://zngguvnf.org/2018-02-25--building-signal-from-source.html
-
-https://github.com/michelamarie/fedora-signal/wiki/How-to-compile-Signal-Desktop-for-Fedora
-
-***
