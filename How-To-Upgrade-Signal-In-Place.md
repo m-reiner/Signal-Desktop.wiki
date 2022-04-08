@@ -1,1 +1,53 @@
-The process to upgrade Signal Desktop to a new version will be very similar to the steps required to build it initially.  I assume in this guide that you have installed the prerequisites listed in my other guide that are required to initially build Signal Desktop in Linux.
+The process to upgrade Signal Desktop to a new version will be very similar to the steps required to build it initially.  I assume in this guide that you have installed the prerequisites listed in my other guide that are required to initially build Signal Desktop in Linux.  I also assume you stuck your code in the same '~/.gitware/Signal-Desktop' folder that I used for my initial build guide.
+
+## Clone the Signal-Desktop repository
+
+First, you'll want to back up or delete your current version of the Signal Desktop code base.  If space is a concern or you just don't care, you can delete the old code base, though that may cause you to lose settings or chat history; I have not tried this to confirm.  I simply renamed mine in case I wanted to roll back.
+
+1. Close out of Signal Desktop if you currently have it running
+2. Rename (or delete) your previous codebase: `mv ~/.gitware/Signal-Desktop ~/.gitware/Signal-Desktop-Old`
+
+## Clone the Signal-Desktop repository
+
+Next, you'll need to clone the active Signal-Desktop repository from signalapp on Github to a local file on your computer:
+
+* `git clone https://github.com/signalapp/Signal-Desktop.git ~/.gitware/Signal-Desktop`
+
+From there, navigate to the folder where you saved your local copy of the Signal-Desktop repository and select the version you'd like to build.  In my example above, we saved the local copy/clone of the Signal project to ~/.gitware/Signal-Desktop:
+
+* `cd ~/.gitware/Signal-Desktop`
+* `git checkout tags/v5.38.0` - this was the most recent build at the time this guide was written; feel free to use whatever is the current build when you're running through this guide.
+
+## Modify package.json
+
+Since Signal only officially supports Debian-based Linux distributions, their code is set up to create a .deb package by default.  We'll need to change that behavior so it creates an Appimage instead to allow you to run it on Fedora.
+
+1. Open the "package.json" file in the root directory of your local copy of Signal-Desktop (~/.gitware/Signal-Desktop in my example)
+2. Search for `"deb"` (for the current v5.38.0 release of Signal, you'll find "deb" on line 391 immediately below the line with `"target": [`)
+3. Update that "deb" to be `"Appimage"`
+
+Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 5.36.0-beta 2, the only instance of "deb" I had to update was on line 391.  When you're done, it should look something like this snippet:
+
+```
+      "target": [
+        "Appimage"
+      ],
+      "icon": "build/icons/png"
+    },
+    "deb": {
+      "depends": [
+```
+
+## Build the package
+
+Now we have come to the part where we actually create the executable we'll be running on Fedora, the actual application.  While you're still in your local instance of Signal-Desktop, which would be `~/.gitware/Signal-Desktop` if you've been following my guide exactly, issue the following commands.  ****Allow each command to finish before proceeding to the next.****
+
+Note: some of the commands, especially the Yarn ones, can take quite some time depending on the speed of your computer and the speed of your internet connection.
+
+1. `yarn install --frozen-lockfile`
+2. `yarn generate`
+3. `yarn build-release`
+
+## Run your updated app
+
+And that should be it!  Since we didn't change anything in terms of location or output names, your previous links and *.Desktop files should still apply.  In my case, all my previous chats were still there and I was not required to re-link the Signal Desktop app to my account; it all just worked with no additional effort.
