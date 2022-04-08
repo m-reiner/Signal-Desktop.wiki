@@ -4,7 +4,7 @@ The process to upgrade Signal Desktop to a new version will be very similar to t
 
 If you have never before built Signal Desktop on your current Fedora installation, please refer to my [How To: First Time Build of Signal Desktop for Fedora 35](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-First-Time-Build-of-Signal-Desktop-for-Fedora-35)
 
-## Clone the Signal-Desktop repository
+## Back up or delete your existing local Signal-Desktop clone
 
 First, you'll want to back up or delete your current version of the Signal Desktop code base.  If space is a concern or you just don't care, you can delete the old code base, though that may cause you to lose settings or chat history; I have not tried this to confirm.  I simply renamed mine in case I wanted to roll back.
 
