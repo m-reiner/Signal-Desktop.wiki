@@ -71,7 +71,7 @@ You can get around the above error by invoking NVM and having it install the ver
 
 Issuing the above command will install the listed version and set it to default.  If you already have that version installed, it will let you know before still making it the default.
 
-One thing I noticed is that using the above command didn't seem to be "sticky" in my experience.  It would work when I ran it ahead of a build, but the next time I went to perform another build after a subsequently newer version of Signal Desktop was released, I would find myself getting this same node error again.  I believe this command will resolve the issue for me going forward now that I have the correct node version installed:
+Another thing I noticed is that using the above command didn't seem to be "sticky" in my experience.  It would work when I ran it ahead of a build, but the next time I went to perform another build after a subsequently newer version of Signal Desktop was released, I would find myself getting this same node error again.  I believe this command will resolve the issue for me going forward now that I have the correct node version installed:
 
 `nvm alias default 16.13.2`
 
