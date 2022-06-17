@@ -56,7 +56,7 @@ Note: some of the commands, especially the Yarn ones, can take quite some time d
 
 And that should be it!  Since we didn't change anything in terms of location or output names, your previous links and *.Desktop files should still apply.  In my case, all my previous chats were still there and I was not required to re-link the Signal Desktop app to my account; it all just worked with no additional effort.
 
-## Common Issues
+## Common Node Issue
 
 One thing that I seem to run into very frequently when building new versions of Signal Desktop is the following error after running `yarn install --frozen-lockfile`:
 
