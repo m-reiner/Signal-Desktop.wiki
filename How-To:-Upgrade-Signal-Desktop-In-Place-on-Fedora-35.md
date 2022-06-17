@@ -66,4 +66,5 @@ error Found incompatible module.
 info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command.``
 
 You can get around the above error by invoking NBM and having it install the version of node that yarn is expecting: 
+
 `nvm install 16.13.2`
