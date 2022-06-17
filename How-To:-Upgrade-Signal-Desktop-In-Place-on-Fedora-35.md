@@ -55,3 +55,15 @@ Note: some of the commands, especially the Yarn ones, can take quite some time d
 ## Run your updated app
 
 And that should be it!  Since we didn't change anything in terms of location or output names, your previous links and *.Desktop files should still apply.  In my case, all my previous chats were still there and I was not required to re-link the Signal Desktop app to my account; it all just worked with no additional effort.
+
+## Common Issues
+
+One thing that I seem to run into very frequently when building new versions of Signal Desktop is the following error after running `yarn install --frozen-lockfile`:
+
+``[1/6] Validating package.json...
+error signal-desktop@5.46.0: The engine "node" is incompatible with this module. Expected version "16.13.2". Got "16.13.0"
+error Found incompatible module.
+info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command.``
+
+You can get around the above error by invoking NBM and having it install the version of node that yarn is expecting: 
+`nvm install 16.13.2`
