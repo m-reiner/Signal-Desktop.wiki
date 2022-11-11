@@ -58,7 +58,7 @@ And that should be it!  Since we didn't change anything in terms of location or 
 
 ## Common Node Issue
 
-#### Failed to build better-sqlite3 (November 11, 2022
+#### Failed to build better-sqlite3 (November 11, 2022)
 
 This was a weird one, but when I wen to run the yarn install for version 5.63.1, I got an error from node-gyp that it couldn't build better-sqlite3.  After trying a bunch of things, it turned out that I needed to install the g++ compiler (`sudo dnf install g++`).  I've built many versions of Signal-Desktop on this machine and never had a problem, so I'm not sure if this is a dependency change of some kind or if I messed something up, but I figured I would document it here.
 
