@@ -27,10 +27,10 @@ From there, navigate to the folder where you saved your local copy of the Signal
 Since Signal only officially supports Debian-based Linux distributions, their code is set up to create a .deb package by default.  We'll need to change that behavior so it creates an Appimage instead to allow you to run it on Fedora.
 
 1. Open the "package.json" file in the root directory of your local copy of Signal-Desktop (~/.gitware/Signal-Desktop in my example)
-2. Search for `"deb"` (for the current v5.38.0 release of Signal, you'll find "deb" on line 391 immediately below the line with `"target": [`)
+2. Search for `"deb"` (for the current v6.10.1 release of Signal, you'll find "deb" on line 391 immediately below the line with `"target": [`)
 3. Update that "deb" to be `"Appimage"`
 
-Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 5.36.0-beta 2, the only instance of "deb" I had to update was on line 398.  When you're done, it should look something like this snippet:
+Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 6.10.1, the only instance of "deb" I had to update was on line 391.  When you're done, it should look something like this snippet:
 
 ```
       "target": [
