@@ -20,7 +20,7 @@ Next, you'll need to clone the active Signal-Desktop repository from signalapp o
 From there, navigate to the folder where you saved your local copy of the Signal-Desktop repository and select the version you'd like to build.  In my example above, we saved the local copy/clone of the Signal project to ~/.gitware/Signal-Desktop:
 
 * `cd ~/.gitware/Signal-Desktop`
-* `git checkout tags/v5.38.0` - this was the most recent build at the time this guide was written; feel free to use whatever is the current build when you're running through this guide.
+* `git checkout tags/v6.10.1` - this was the most recent build at the time this guide was written; feel free to use whatever is the current build when you're running through this guide.
 
 ## Modify package.json
 
@@ -30,7 +30,7 @@ Since Signal only officially supports Debian-based Linux distributions, their co
 2. Search for `"deb"` (for the current v5.38.0 release of Signal, you'll find "deb" on line 391 immediately below the line with `"target": [`)
 3. Update that "deb" to be `"Appimage"`
 
-Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 5.36.0-beta 2, the only instance of "deb" I had to update was on line 391.  When you're done, it should look something like this snippet:
+Ignore the second "deb" entry that is immediately followed by "depends" below the first "deb" entry you updated.  You only need to update the first instance of "deb" that comes immediately after the "target" line.  Again, when I was performing these steps for version 5.36.0-beta 2, the only instance of "deb" I had to update was on line 398.  When you're done, it should look something like this snippet:
 
 ```
       "target": [
