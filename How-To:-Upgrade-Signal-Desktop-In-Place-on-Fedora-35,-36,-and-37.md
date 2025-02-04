@@ -83,3 +83,38 @@ Another thing I noticed is that using the above command didn't seem to be "stick
 After issuing the above command, you can double-check your default node version at any time with this command:
 
 `node -v`
+
+#### Failed to apply patch for package backbone at path (January 15, 2025)
+
+I started running into the error below and didn't bother to look into it for a few versions:
+
+```
+**ERROR** Failed to apply patch for package backbone at path
+  
+    node_modules/backbone
+
+  This error was caused because patch-package cannot apply the following patch file:
+
+    patches/backbone+1.6.0.patch
+
+  Try removing node_modules and trying again. If that doesn't work, maybe there was
+  an accidental change made to the patch file? Try recreating it by manually
+  editing the appropriate files and running:
+  
+    patch-package backbone
+  
+  If that doesn't work, then it's a bug in patch-package, so please submit a bug
+  report. Thanks!
+
+    https://github.com/ds300/patch-package/issues
+    
+
+---
+patch-package finished with 1 error(s).
+error Command failed with exit code 1.
+info Visit https://yarnpkg.com/en/docs/cli/install for documentation about this command.
+```
+
+I tried to issue `npm prune node_modules` to clean it up as the prompt suggests, but the install with frozen-lockfile still failed afterward.  
+
+The solution ended up being to issue `npm ci`, which forces a "clean install" of the supporting packages.  After that, the generate and build-release commands in Yarn worked fine.  This is confirmed to be working as of Signal-Desktop 7.40.1.
