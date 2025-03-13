@@ -59,6 +59,6 @@ And that's it, you should not have a Flatpak file you can install!
 To install your new Flatpak file:
 
 1. `cd release/`
-2. `flatpak Signal-7.46.0-x86_64.flatpak `
+2. `sudo flatpak install Signal-7.46.0-x86_64.flatpak `
 
-Again, my example above is for version 7.46.0.  For step 2 above, use whatever version file name you created.
+Again, my example above is for version 7.46.0; for step 2 above, use whatever version file name you created.  You will need 
