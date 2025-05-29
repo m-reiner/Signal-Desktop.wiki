@@ -1,10 +1,10 @@
 ## Welcome!
 
-I have collected the steps in this guide that I followed to get the Signal Desktop app running under Fedora Linux 35 (Workstation Edition) using GNOME 41.5 and X11.  I last ran through these steps as recently as June 17, 2022 for Signal Desktop build 5.46.0.
+I have collected the steps in this guide that I followed to build the Signal-Desktop Flatpak from source using my Arch machine with Wayland.  I last ran through these steps as recently as May 29, 2026 for Signal Desktop build 7.56.0.
 
-If you've never built Signal Desktop on your current installation of Fedora, then check out [How To: First Time Build of Signal Desktop for Fedora 35, 36, and 37](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-First-Time-Build-of-Signal-Desktop-for-Fedora-35,-36,-and-37).
+If this is your first time building the Signal Desktop Flatpak, then check out [How To: Initial Signal‐Desktop Build ‐ Flatpak on Arch Linux](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-Initial-Signal%E2%80%90Desktop-Build-%E2%80%90-Flatpak-on-Arch-Linux).
 
-If you've already installed Signal Desktop on your current Fedora installation and are looking to update Signal to a newer release, check out [How To: Upgrade Signal Desktop In Place on Fedora 35, 36, and 37](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-Upgrade-Signal-Desktop-In-Place-on-Fedora-35,-36,-and-37).
+If you've already successfully built the Signal Desktop Flatpak using this guide and are looking to build a newer release to upgrade your instance of Signal Desktop, check out [How To: Upgrade Signal Desktop In Place on Arch Linux (Flatpak)](https://github.com/m-reiner/Signal-Desktop/wiki/How-To:-Upgrade-Signal-Desktop-In-Place-on-Arch-Linux-(Flatpak)).
 
 *** 
 ## Sources
