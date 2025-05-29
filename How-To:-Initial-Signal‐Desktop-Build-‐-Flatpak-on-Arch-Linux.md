@@ -60,7 +60,7 @@ Note: some of the commands, especially the Yarn ones, can take quite some time d
 
 Provided all the steps in the previous section to build the package completed successfully, congratulations: you have a launch-able application now!  From your local copy of Signal-Desktop, you can find it by navigating to /release/.
 
-Now, all you have to do is use flatpak to install it.  Navigate to your `.gitware/Signal-Desktop/release` and run: 
+Now, all you have to do is use flatpak to install it.  Navigate to your `~/.gitware/Signal-Desktop/release` and run: 
 
 1. `sudo flatpak install Signal-7.56.0-x86_64.flatpak`
 
