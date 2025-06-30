@@ -56,9 +56,8 @@ Now we have come to the part where we actually create the executable we'll be ru
 
 And that's it, you should not have a Flatpak file you can install!  
 
-To install your new Flatpak file:
+To install your new Flatpak file, issue the below command after replacing '7.46.0' in my example with whatever version you built:
 
-1. `cd release/`
-2. `sudo flatpak install Signal-7.46.0-x86_64.flatpak `
+1. `flatpak --user install ~/.gitware/Signal-Desktop/release/Signal-7.46.0-x86_64.flatpak`
 
 Again, my example above is for version 7.46.0; for step 2 above, use whatever version file name you created.  You will need 
