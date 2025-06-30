@@ -62,7 +62,7 @@ Provided all the steps in the previous section to build the package completed su
 
 Now, all you have to do is use flatpak to install it.  Navigate to your `~/.gitware/Signal-Desktop/release` and run: 
 
-1. `sudo flatpak install Signal-7.56.0-x86_64.flatpak`
+1. `flatpak --user install ~/.gitware/Signal-Desktop/release/Signal-7.56.0-x86_64.flatpak`
 
 You may be prompted to install other things from the Flathub repository to support what you just built, so look over any suggestions the system presents to you and accept them once you feel comfortable.
 
