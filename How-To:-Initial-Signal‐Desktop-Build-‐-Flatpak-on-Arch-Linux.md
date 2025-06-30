@@ -11,7 +11,7 @@ If you've never built Signal Desktop on your current install of Arch, begin here
 5. `sudo pacman -S git-lfs`
 6. [Install nvm.sh](https://github.com/nvm-sh/nvm#installing-and-updating) 
     * I used this command as of May 29, 2025: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
-7. `flatpak remote-add --if-not-exists flathub https://flathub.org/repo/flathub.flatpakrepo`
+7. `flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
 8. `npm install -g pnpm`
 9. Once everything above installs successfully, close out all instances of your terminal and then re-open it
 
