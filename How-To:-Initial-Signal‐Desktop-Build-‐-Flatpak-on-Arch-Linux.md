@@ -4,16 +4,11 @@ If you've never built Signal Desktop on your current install of Arch, begin here
 
 ## Install all prerequisite tools
 
-1. `sudo pacman -S devtools`
-2. `sudo pacman -S flatpak`
-3. `sudo pacman -S flatpak-builder`
-4. `sudo pacman -S npm`
-5. `sudo pacman -S git-lfs`
-6. [Install nvm.sh](https://github.com/nvm-sh/nvm#installing-and-updating) 
+1. `sudo pacman -S devtools flatpak flatpak-builder git git-lfs npm pnpm`
+2. [Install nvm.sh](https://github.com/nvm-sh/nvm#installing-and-updating) 
     * I used this command as of May 29, 2025: `curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.40.3/install.sh | bash`
-7. `flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
-8. `npm install -g pnpm`
-9. Once everything above installs successfully, close out all instances of your terminal and then re-open it
+3. `flatpak remote-add --if-not-exists --user flathub https://dl.flathub.org/repo/flathub.flatpakrepo`
+4. Once everything above installs successfully, close out all instances of your terminal and then re-open it
 
 ## Clone the Signal-Desktop repository
 
